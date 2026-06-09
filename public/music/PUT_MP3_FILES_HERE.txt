@@ -1,0 +1,3 @@
+Put your MP3 files in this folder.
+Example: fire.mp3
+Then edit src/playlist.js to list each song.
